@@ -6,10 +6,10 @@ TODO
 [ToStringHelper](ToStringHelper)<br/>
 
 ### Extensions
-[Object-extensions](Object)<br/>
-[String-extensions](String)<br/>
-[Dictionary-extensions](Dictionary)<br/>
-[Collection-extensions](Collection)<br/>
+[Object](Object-extensions)<br/>
+[String](String-extensions)<br/>
+[Dictionary](Dictionary-extensions)<br/>
+[Collection](Collection-extensions)<br/>
 
 ### Utils
 [Objects](Objects)<br/>
