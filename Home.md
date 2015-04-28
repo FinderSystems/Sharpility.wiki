@@ -1,25 +1,22 @@
 TODO 
 
 ### Features
-[Objects](Objects)
-[Precognitions](Precognitions)
-[ToStringHelper](ToStringHelper)
+[Objects](Objects)<br/>
+[Precognitions](Precognitions)<br/>
+[ToStringHelper](ToStringHelper)<br/>
 
 ### Extensions
-[Object](Object)
-
-[String](String)
-
-[Dictionary](Dictionary)
-
-[Collection](Collection)
+[Object](Object)<br/>
+[String](String)<br/>
+[Dictionary](Dictionary)<br/>
+[Collection](Collection)<br/>
 
 ### Utils
-[Objects](Objects)
-[Strings](Strings)
-[Numbers](Numbers)
-[Enums](Enums)
-[Reflections](Reflections)
-[Lists](Lists)
-[Sets](Sets)
-[Dictionaries](Dictionaries)
+[Objects](Objects)<br/>
+[Strings](Strings)<br/>
+[Numbers](Numbers)<br/>
+[Enums](Enums)<br/>
+[Reflections](Reflections)<br/>
+[Lists](Lists)<br/>
+[Sets](Sets)<br/>
+[Dictionaries](Dictionaries)<br/>
