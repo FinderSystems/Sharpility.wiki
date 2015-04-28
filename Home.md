@@ -1,7 +1,7 @@
 TODO 
 
 ### Features
-[Objects](Objects)<br/>
+[Collections](Collections)<br/>
 [Precognitions](Precognitions)<br/>
 [ToStringHelper](ToStringHelper)<br/>
 
